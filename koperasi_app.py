@@ -34,7 +34,7 @@ def ongkos_kirim_koperasi(anggota: str, berat: float) -> float:
 
 
 def berat_valid(berat: float) -> bool:
-    return 0 < berat < BERAT_MAKS
+    return 0 < berat <= BERAT_MAKS
 
 
 def rupiah(nilai: float) -> str:
