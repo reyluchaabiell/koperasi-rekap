@@ -117,7 +117,8 @@ st.markdown(
         .block-container {max-width: 760px; padding-top: 2rem;}
         h1 {font-weight: 700; letter-spacing: -0.5px;}
         div[data-testid="stMetric"] {
-            background: #f7f8fa; border: 1px solid #e6e8ec;
+            background: rgba(128, 128, 128, 0.12);
+            border: 1px solid rgba(128, 128, 128, 0.30);
             padding: 14px 16px; border-radius: 12px;
         }
         div[data-testid="stMetricValue"] {font-size: 1.4rem;}
