@@ -10,7 +10,7 @@ import streamlit as st
 # ---------------------------------------------------------------------------
 # Konfigurasi & logika bisnis
 # ---------------------------------------------------------------------------
-BERAT_MAKS = 10  # berat >= 10 kg ditolak
+BERAT_MAKS = 10  # berat > 10 kg ditolak
 TARIF_DASAR = 10000
 TARIF_PER_KG = 3000
 BATAS_BERAT_DASAR = 2
